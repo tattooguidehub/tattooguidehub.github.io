@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tattoo Pain Chart — Most &amp; Least Painful Placements (1–10)</title>
+<meta name="description" content="Interactive tattoo pain chart: compare ribs, forearm, wrist, ankle, feet and more on a 1–10 scale, with what each placement feels like and session tips.">
+<link rel="canonical" href="https://tattooguidehub.github.io/tattoo-pain-chart.html">
+<meta name="theme-color" content="#0F0F14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tattoo Guide Hub">
+<meta property="og:title" content="Tattoo Pain Chart — Most &amp; Least Painful Placements (1–10)">
+<meta property="og:description" content="Interactive tattoo pain chart: compare ribs, forearm, wrist, ankle, feet and more on a 1–10 scale, with what each placement feels like and session tips.">
+<meta property="og:url" content="https://tattooguidehub.github.io/tattoo-pain-chart.html">
+<meta property="og:image" content="https://tattooguidehub.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tattoo Pain Chart — Most &amp; Least Painful Placements (1–10)">
+<meta name="twitter:description" content="Interactive tattoo pain chart: compare ribs, forearm, wrist, ankle, feet and more on a 1–10 scale, with what each placement feels like and session tips.">
+<meta name="twitter:image" content="https://tattooguidehub.github.io/og-image.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap header-in">
+<a class="brand" href="/"><img src="/logo-icon.png" alt="Tattoo Guide Hub logo" width="44" height="44"><span>Tattoo <span class="guide">Guide</span> Hub</span></a>
+<nav class="main" aria-label="Main navigation">
+<a href="/">Home</a><a href="/tattoo-size-chart.html">Size Chart</a><a href="/tattoo-pain-chart.html">Pain Chart</a><a href="/tattoo-cost-estimator.html">Cost Estimator</a><a href="/tattoo-font-preview.html">Font Preview</a>
+</nav></div></header>
+<main class="wrap">
+<h1 class="page">Tattoo Pain Chart</h1>
+<p class="lead">Which tattoo placements hurt the most &mdash; and which are easy first-tattoo spots? Pick a body area to see its typical pain level, why it feels that way, and tips for getting through the session.</p>
+<div class="note pink"><strong>Honest note first:</strong> pain is personal. These ratings are commonly reported averages on a 1&ndash;10 scale. Your tolerance, the artist&rsquo;s technique, needle grouping, session length, sleep and food all change how it feels. Use this chart to prepare, not to scare yourself.</div>
+
+<div class="tool">
+<h2 style="margin-top:0">Check a body area</h2>
+<label for="area">Body area</label>
+<select id="area"></select>
+<div class="result" id="painResult" aria-live="polite"></div>
+</div>
+
+<h2><span class="bar"></span>Full pain chart, least to most painful</h2>
+<div class="table-scroll"><table id="painTable">
+<tr><th>Body area</th><th>Pain (1&ndash;10)</th><th>What it usually feels like</th></tr>
+</table></div>
+
+<h2><span class="bar"></span>Why some spots hurt more</h2>
+<p>Three things drive most of the difference. <strong>Bone close to skin</strong> (ribs, feet, elbows, spine) means the needle vibration has nowhere to go. <strong>Thin, sensitive skin</strong> (inner arm, armpit, neck, behind the knee) has more nerve endings and stretches easily. <strong>Fat and muscle</strong> (outer thigh, upper arm, calf) act like a cushion, which is why those areas are classic &ldquo;easy&rdquo; placements. Areas that move or stretch a lot also tend to feel more intense as a session goes on.</p>
+<h2><span class="bar"></span>Tips that genuinely help</h2>
+<ul>
+<li><strong>Sleep and eat beforehand.</strong> A full stomach and a rested body handle pain noticeably better. Bring a sugary drink or snack for longer sessions.</li>
+<li><strong>Hydrate and moisturise in the days before</strong> (not on the day &mdash; clean, product-free skin is best for the appointment).</li>
+<li><strong>Do not drink alcohol the night before.</strong> It thins the blood, can increase bleeding and makes pain feel worse.</li>
+<li><strong>Breathe out slowly</strong> during long lines, and ask for short breaks when you need them &mdash; good artists expect this.</li>
+<li><strong>Ask about numbing cream before you use it.</strong> Some artists dislike how it changes the skin; never apply it without checking first.</li>
+<li><strong>Start smaller on spicy placements.</strong> A first tattoo on the ribs or foot is brave; a forearm or calf piece teaches you how you handle the process.</li>
+</ul>
+<div class="note"><strong>Planning next:</strong> pair this with the <a href="/tattoo-size-chart.html">size chart</a> (bigger pieces mean longer sessions) and the <a href="/tattoo-cost-estimator.html">cost estimator</a> to budget for the time in the chair. See our <a href="/disclaimer.html">Disclaimer</a> &mdash; this chart is general information, not medical advice.</div>
+</main>
+<script>
+var areas=[
+{name:'Outer upper arm / bicep',pain:3,feel:'Dull scratching; one of the easiest spots.',tip:'Great first-tattoo placement. Easy to sit for longer sessions.'},
+{name:'Forearm (outer)',pain:3,feel:'Mild to moderate scratching, easy to tolerate.',tip:'Popular first spot. Inner forearm is a little spicier than outer.'},
+{name:'Calf',pain:3,feel:'Manageable, steady discomfort.',tip:'Muscle cushions the needle. Standing/walking afterwards can feel tight.'},
+{name:'Outer thigh',pain:3,feel:'Low pain, lots of cushioning.',tip:'Ideal for larger pieces if you want an easier sit.'},
+{name:'Shoulder',pain:4,feel:'Moderate; sharper near the collarbone.',tip:'Keep the design slightly away from the collarbone for an easier session.'},
+{name:'Upper back',pain:4,feel:'Moderate, sharper over shoulder blades and spine.',tip:'Most people sit well for back work; spine lines sting more.'},
+{name:'Chest',pain:5,feel:'Moderate to strong, especially near sternum and collarbone.',tip:'Breathing moves the skin, so relax and breathe steadily.'},
+{name:'Ankle',pain:6,feel:'Sharp over the ankle bones, easier on fleshy parts.',tip:'Small designs here are quick; socks/shoes can rub while healing.'},
+{name:'Wrist',pain:6,feel:'Sharp and stingy, thin skin over bone and tendons.',tip:'Keep it simple and small for a fast session.'},
+{name:'Neck',pain:6,feel:'Sensitive skin; front of neck is spicier than the sides.',tip:'Visible placement &mdash; check workplace policies first.'},
+{name:'Hand / fingers',pain:7,feel:'Sharp, bony and nerve-dense.',tip:'Hand tattoos fade faster and often need touch-ups.'},
+{name:'Inner arm / bicep',pain:7,feel:'Thin, soft skin; surprisingly intense.',tip:'Shorter sessions help. The closer to the armpit, the spicier.'},
+{name:'Ribs / side',pain:8,feel:'Intense; bone close to skin and every breath moves it.',tip:'Eat well, plan breaks, and consider a smaller first piece here.'},
+{name:'Feet',pain:8,feel:'Very sharp over bones and tendons.',tip:'Healing is awkward with shoes &mdash; plan footwear and time off your feet.'},
+{name:'Elbow / knee',pain:8,feel:'Bony, stretchy skin; lines can feel electric.',tip:'Artists often work these areas in shorter bursts.'},
+{name:'Armpit',pain:9,feel:'Among the most painful spots: thin skin, many nerves.',tip:'Only commit if you really want it there; sessions are usually short.'},
+{name:'Spine',pain:7,feel:'Sharp vibration directly over the vertebrae.',tip:'Designs that sit beside the spine are easier than directly on it.'},
+{name:'Head / face',pain:7,feel:'Thin skin over skull; vibration can feel intense.',tip:'Highly visible and often restricted by studios and employers.'}
+];
+var sel=document.getElementById('area');
+areas.slice().sort(function(a,b){return a.name.localeCompare(b.name);}).forEach(function(a){var o=document.createElement('option');o.value=a.name;o.textContent=a.name;sel.appendChild(o);});
+function label(p){return p<=3?'Low':p<=5?'Moderate':p<=7?'High':'Very high';}
+function show(){var a=areas.filter(function(x){return x.name===sel.value;})[0];
+document.getElementById('painResult').innerHTML='<strong>'+a.name+': '+a.pain+'/10 ('+label(a.pain)+')</strong><div class="meter"><div style="width:'+(a.pain*10)+'%"></div></div>'+a.feel+'<br><strong>Tip:</strong> '+a.tip;}
+sel.value='Forearm (outer)';sel.addEventListener('change',show);show();
+var tbl=document.getElementById('painTable');
+areas.slice().sort(function(a,b){return a.pain-b.pain;}).forEach(function(a){var tr=document.createElement('tr');tr.innerHTML='<td><strong>'+a.name+'</strong></td><td>'+a.pain+'/10 &mdash; '+label(a.pain)+'</td><td>'+a.feel+'</td>';tbl.appendChild(tr);});
+</script>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><img src="/logo-icon.png" alt="Tattoo Guide Hub logo" width="72" height="72">
+<p><strong style="color:#fff">Tattoo Guide Hub</strong><br>Bold ink, real guides. Tattoo ideas, meanings, placement guides, styles and aftercare tips.</p></div>
+<div><h3>Free Tools</h3><ul>
+<li><a href="/tattoo-size-chart.html">Tattoo Size Chart</a></li>
+<li><a href="/tattoo-pain-chart.html">Tattoo Pain Chart</a></li>
+<li><a href="/tattoo-cost-estimator.html">Tattoo Cost Estimator</a></li>
+<li><a href="/tattoo-font-preview.html">Tattoo Font Preview</a></li>
+</ul></div>
+<div><h3>About &amp; Legal</h3><ul>
+<li><a href="/about.html">About Us</a></li>
+<li><a href="/contact.html">Contact</a></li>
+<li><a href="/privacy-policy.html">Privacy Policy</a></li>
+<li><a href="/terms.html">Terms of Use</a></li>
+<li><a href="/disclaimer.html">Disclaimer</a></li>
+</ul></div>
+</div>
+<p class="copyright">&copy; 2026 Tattoo Guide Hub. All rights reserved. Content on this site is for general information only and is not medical advice. Tattoos are permanent &mdash; always choose a licensed, reputable artist and check the legal age and rules where you live.</p>
+</div></footer>
+</body>
+</html>

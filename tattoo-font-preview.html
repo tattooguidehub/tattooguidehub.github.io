@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tattoo Font Preview — Script, Gothic &amp; Lettering Styles</title>
+<meta name="description" content="Preview a name, word or quote in tattoo lettering styles: elegant script, gothic blackletter, typewriter and handwritten fonts, with size and ink colour controls.">
+<link rel="canonical" href="https://tattooguidehub.github.io/tattoo-font-preview.html">
+<meta name="theme-color" content="#0F0F14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tattoo Guide Hub">
+<meta property="og:title" content="Tattoo Font Preview — Script, Gothic &amp; Lettering Styles">
+<meta property="og:description" content="Preview a name, word or quote in tattoo lettering styles: elegant script, gothic blackletter, typewriter and handwritten fonts, with size and ink colour controls.">
+<meta property="og:url" content="https://tattooguidehub.github.io/tattoo-font-preview.html">
+<meta property="og:image" content="https://tattooguidehub.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tattoo Font Preview — Script, Gothic &amp; Lettering Styles">
+<meta name="twitter:description" content="Preview a name, word or quote in tattoo lettering styles: elegant script, gothic blackletter, typewriter and handwritten fonts, with size and ink colour controls.">
+<meta name="twitter:image" content="https://tattooguidehub.github.io/og-image.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@600&family=Pirata+One&family=UnifrakturMaguntia&family=Special+Elite&family=Caveat:wght@600&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site"><div class="wrap header-in">
+<a class="brand" href="/"><img src="/logo-icon.png" alt="Tattoo Guide Hub logo" width="44" height="44"><span>Tattoo <span class="guide">Guide</span> Hub</span></a>
+<nav class="main" aria-label="Main navigation">
+<a href="/">Home</a><a href="/tattoo-size-chart.html">Size Chart</a><a href="/tattoo-pain-chart.html">Pain Chart</a><a href="/tattoo-cost-estimator.html">Cost Estimator</a><a href="/tattoo-font-preview.html">Font Preview</a>
+</nav></div></header>
+<main class="wrap">
+<h1 class="page">Tattoo Font Preview</h1>
+<p class="lead">Type a name, word or short quote and see it in tattoo-friendly lettering styles &mdash; elegant script, gothic blackletter, typewriter, handwritten and more. Adjust the size and colour to picture it on skin.</p>
+<div class="tool">
+<label for="text">Your text</label>
+<input id="text" type="text" value="Forever" maxlength="60" autocomplete="off">
+<div class="cols">
+<div><label for="fontsize">Preview size: <span id="sizeVal">56</span>px</label>
+<input id="fontsize" type="range" min="28" max="110" value="56"></div>
+<div><label for="ink">Ink colour</label>
+<select id="ink"><option value="#14141C" selected>Black ink</option><option value="#FF2E88">Hot pink</option><option value="#7A1E3F">Deep burgundy</option><option value="#1E3A6E">Navy blue</option></select></div>
+</div>
+<p style="margin-top:16px"><button class="btn" id="copyBtn" type="button">Copy text</button> <span id="copyMsg" aria-live="polite"></span></p>
+</div>
+<div id="previews"></div>
+<div class="note"><strong>Preview only:</strong> these are web-font approximations to help you choose a lettering <em>style</em>. A tattoo artist will normally redraw lettering by hand to fit your placement, spacing and line weight. Always proofread the final stencil letter by letter before the needle starts &mdash; especially names and dates.</div>
+<h2><span class="bar"></span>Choosing tattoo lettering that lasts</h2>
+<h3>Script and cursive</h3>
+<p>Flowing script suits names, quotes and memorial pieces and follows the curves of the forearm, collarbone and ribs beautifully. Keep letters large enough that loops and counters (the enclosed spaces in letters like &ldquo;a&rdquo; and &ldquo;e&rdquo;) stay open as the tattoo ages.</p>
+<h3>Gothic and blackletter</h3>
+<p>Bold blackletter reads strong and traditional and holds up well at medium sizes because the strokes are thick. It needs more room than script for the same word, so measure carefully with the <a href="/tattoo-size-chart.html">size chart</a>.</p>
+<h3>Typewriter and handwritten</h3>
+<p>Typewriter lettering gives a vintage, stamped feel that works for short phrases and dates. Handwritten styles feel personal &mdash; some people even bring a loved one&rsquo;s actual handwriting for the artist to trace.</p>
+<h3>Size and spacing rules of thumb</h3>
+<ul>
+<li>Very small lettering blurs first. If a word must stay readable for years, give each letter real height.</li>
+<li>Long quotes need a placement with length: forearm, ribs, thigh or back.</li>
+<li>Check the text in a mirror and in photos &mdash; and have a second person proofread it.</li>
+</ul>
+<p>Once you like a style, check placement comfort in the <a href="/tattoo-pain-chart.html">pain chart</a> and budget with the <a href="/tattoo-cost-estimator.html">cost estimator</a>.</p>
+</main>
+<script>
+var fonts=[
+{name:'Elegant Script',css:"'Great Vibes',cursive"},
+{name:'Flowing Script',css:"'Dancing Script',cursive"},
+{name:'Gothic Blackletter',css:"'Pirata One',serif"},
+{name:'Classic Blackletter',css:"'UnifrakturMaguntia',serif"},
+{name:'Typewriter',css:"'Special Elite',monospace"},
+{name:'Handwritten',css:"'Caveat',cursive"},
+{name:'Decorative Serif',css:"'Cinzel Decorative',serif"}
+];
+var box=document.getElementById('previews');
+fonts.forEach(function(f){var d=document.createElement('div');d.className='font-preview';
+d.innerHTML='<div class="fname">'+f.name+'</div><div class="sample" style="font-family:'+f.css+'"></div>';box.appendChild(d);});
+function render(){var t=document.getElementById('text').value.trim()||'Your text';
+var s=document.getElementById('fontsize').value,c=document.getElementById('ink').value;
+document.getElementById('sizeVal').textContent=s;
+document.querySelectorAll('.font-preview .sample').forEach(function(el){el.textContent=t;el.style.fontSize=s+'px';el.style.color=c;});}
+['text','fontsize','ink'].forEach(function(id){document.getElementById(id).addEventListener('input',render);document.getElementById(id).addEventListener('change',render);});
+document.getElementById('copyBtn').addEventListener('click',function(){
+var t=document.getElementById('text').value,msg=document.getElementById('copyMsg');
+function done(){msg.textContent='Copied: '+t;}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){msg.textContent='Copy failed — select the text manually.';});}
+else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){msg.textContent='Copy failed — select the text manually.';}ta.remove();}});
+render();
+</script>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><img src="/logo-icon.png" alt="Tattoo Guide Hub logo" width="72" height="72">
+<p><strong style="color:#fff">Tattoo Guide Hub</strong><br>Bold ink, real guides. Tattoo ideas, meanings, placement guides, styles and aftercare tips.</p></div>
+<div><h3>Free Tools</h3><ul>
+<li><a href="/tattoo-size-chart.html">Tattoo Size Chart</a></li>
+<li><a href="/tattoo-pain-chart.html">Tattoo Pain Chart</a></li>
+<li><a href="/tattoo-cost-estimator.html">Tattoo Cost Estimator</a></li>
+<li><a href="/tattoo-font-preview.html">Tattoo Font Preview</a></li>
+</ul></div>
+<div><h3>About &amp; Legal</h3><ul>
+<li><a href="/about.html">About Us</a></li>
+<li><a href="/contact.html">Contact</a></li>
+<li><a href="/privacy-policy.html">Privacy Policy</a></li>
+<li><a href="/terms.html">Terms of Use</a></li>
+<li><a href="/disclaimer.html">Disclaimer</a></li>
+</ul></div>
+</div>
+<p class="copyright">&copy; 2026 Tattoo Guide Hub. All rights reserved. Content on this site is for general information only and is not medical advice. Tattoos are permanent &mdash; always choose a licensed, reputable artist and check the legal age and rules where you live.</p>
+</div></footer>
+</body>
+</html>

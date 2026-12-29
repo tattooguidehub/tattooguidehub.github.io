@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tattoo Cost Estimator — Rough Price Range by Size &amp; Style</title>
+<meta name="description" content="Estimate tattoo cost by size, style, colour, placement and artist level. Get an approximate price range for budgeting before asking studios for quotes.">
+<link rel="canonical" href="https://tattooguidehub.github.io/tattoo-cost-estimator.html">
+<meta name="theme-color" content="#0F0F14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tattoo Guide Hub">
+<meta property="og:title" content="Tattoo Cost Estimator — Rough Price Range by Size &amp; Style">
+<meta property="og:description" content="Estimate tattoo cost by size, style, colour, placement and artist level. Get an approximate price range for budgeting before asking studios for quotes.">
+<meta property="og:url" content="https://tattooguidehub.github.io/tattoo-cost-estimator.html">
+<meta property="og:image" content="https://tattooguidehub.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tattoo Cost Estimator — Rough Price Range by Size &amp; Style">
+<meta name="twitter:description" content="Estimate tattoo cost by size, style, colour, placement and artist level. Get an approximate price range for budgeting before asking studios for quotes.">
+<meta name="twitter:image" content="https://tattooguidehub.github.io/og-image.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap header-in">
+<a class="brand" href="/"><img src="/logo-icon.png" alt="Tattoo Guide Hub logo" width="44" height="44"><span>Tattoo <span class="guide">Guide</span> Hub</span></a>
+<nav class="main" aria-label="Main navigation">
+<a href="/">Home</a><a href="/tattoo-size-chart.html">Size Chart</a><a href="/tattoo-pain-chart.html">Pain Chart</a><a href="/tattoo-cost-estimator.html">Cost Estimator</a><a href="/tattoo-font-preview.html">Font Preview</a>
+</nav></div></header>
+<main class="wrap">
+<h1 class="page">Tattoo Cost Estimator</h1>
+<p class="lead">How much does a tattoo cost? It depends on size, detail, colour, placement and your artist. Use this estimator to get a rough price <em>range</em> for budgeting before you ask studios for real quotes.</p>
+<div class="tool">
+<h2 style="margin-top:0">Estimate your tattoo</h2>
+<div class="cols">
+<div><label for="size">Size (longest side, inches)</label><input id="size" type="number" min="0.5" max="30" step="0.5" value="4" inputmode="decimal"></div>
+<div><label for="style">Style / detail level</label>
+<select id="style"><option value="0.8">Simple linework / minimalist</option><option value="1" selected>Standard detail (traditional, floral, script)</option><option value="1.45">High detail (realism, portrait, fine detail)</option></select></div>
+<div><label for="colour">Colour</label>
+<select id="colour"><option value="1" selected>Black &amp; grey / blackwork</option><option value="1.25">Full colour</option></select></div>
+<div><label for="place">Placement difficulty</label>
+<select id="place"><option value="1" selected>Easy flat area (arm, calf, thigh, back)</option><option value="1.15">Tricky area (ribs, neck, chest, stomach)</option><option value="1.3">Very tricky (hands, feet, fingers, head)</option></select></div>
+<div><label for="tier">Artist level / price level</label>
+<select id="tier"><option value="0.65">Lower-cost region / newer artist</option><option value="1" selected>Average city studio / experienced artist</option><option value="1.7">Premium city / in-demand specialist</option></select></div>
+</div>
+<div class="result" id="costResult" aria-live="polite"></div>
+</div>
+<div class="note pink"><strong>Estimate only.</strong> These are rough, approximate ranges in US dollars for planning and budgeting &mdash; not quotes and not a promise of what any artist will charge. Only your chosen artist can price your tattoo after seeing the design, size and placement. Always get quotes from reputable, licensed studios.</div>
+
+<h2><span class="bar"></span>What actually drives tattoo prices</h2>
+<h3>Time in the chair</h3>
+<p>Most pricing is really time pricing. Many artists charge by the hour for larger work and a flat rate for small pieces, with a shop minimum that covers sterile setup, needles, ink and drawing time. That is why a tiny tattoo can still cost a noticeable amount: the fixed costs are the same whether the piece takes twenty minutes or an hour.</p>
+<h3>Size and detail together</h3>
+<p>Doubling the size of a design more than doubles the work, because the area grows with the square of the length. Detail multiplies it again: realism, smooth shading and dense colour packing take far longer than clean linework. This is also why going slightly bigger often looks better <em>and</em> ages better, even though it costs more.</p>
+<h3>Colour, placement and artist</h3>
+<p>Colour usually adds time (more ink changes, more packing, sometimes a second pass). Awkward placements slow the artist down because skin must be stretched and the client repositioned. Finally, experience and demand matter: a specialist with a months-long waiting list in an expensive city will charge far more than a newer artist in a lower-cost area &mdash; and for permanent work, skill is usually worth paying for.</p>
+<h2><span class="bar"></span>Budgeting tips</h2>
+<ul>
+<li><strong>Save for the artist you want</strong> rather than shrinking a design to fit a cheap quote. Removal and cover-ups cost far more than doing it well first.</li>
+<li><strong>Ask what the quote includes:</strong> drawing revisions, touch-up policy, and whether large work is priced per session.</li>
+<li><strong>Tip where it is customary</strong> (commonly 15&ndash;25% in the US) and factor it into your budget.</li>
+<li><strong>Plan multi-session pieces honestly:</strong> sleeves and back pieces are usually paid session by session over months.</li>
+</ul>
+<p>Not sure about size yet? Start with the <a href="/tattoo-size-chart.html">tattoo size chart</a>, and check session comfort in the <a href="/tattoo-pain-chart.html">pain chart</a>.</p>
+</main>
+<script>
+function money(n){var step=n<200?5:10;return '$'+(Math.round(n/step)*step).toLocaleString('en-US');}
+function estimate(){var size=parseFloat(document.getElementById('size').value);
+var out=document.getElementById('costResult');
+if(isNaN(size)||size<=0){out.innerHTML='Enter a size in inches to see an estimate.';return;}
+var style=parseFloat(document.getElementById('style').value),colour=parseFloat(document.getElementById('colour').value),
+place=parseFloat(document.getElementById('place').value),tier=parseFloat(document.getElementById('tier').value);
+var area=size*size*0.8; /* designs rarely fill a full square */
+var base=55*Math.pow(area,0.72); /* time grows with area, with economy of scale */
+var mid=base*style*colour*place*tier;
+var minimum=70*tier; if(mid<minimum)mid=minimum;
+var lo=mid*0.7,hi=mid*1.35;
+var sessions=size>=10?' This size is usually done over multiple sessions, paid per session.':'';
+out.innerHTML='Rough estimate: <strong>'+money(lo)+' &ndash; '+money(hi)+'</strong> (USD, approximate).'+sessions+'<br><span style="font-size:.95rem">Use this range to budget, then get real quotes from licensed artists with your reference design.</span>';}
+['size','style','colour','place','tier'].forEach(function(id){document.getElementById(id).addEventListener('input',estimate);document.getElementById(id).addEventListener('change',estimate);});
+estimate();
+</script>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><img src="/logo-icon.png" alt="Tattoo Guide Hub logo" width="72" height="72">
+<p><strong style="color:#fff">Tattoo Guide Hub</strong><br>Bold ink, real guides. Tattoo ideas, meanings, placement guides, styles and aftercare tips.</p></div>
+<div><h3>Free Tools</h3><ul>
+<li><a href="/tattoo-size-chart.html">Tattoo Size Chart</a></li>
+<li><a href="/tattoo-pain-chart.html">Tattoo Pain Chart</a></li>
+<li><a href="/tattoo-cost-estimator.html">Tattoo Cost Estimator</a></li>
+<li><a href="/tattoo-font-preview.html">Tattoo Font Preview</a></li>
+</ul></div>
+<div><h3>About &amp; Legal</h3><ul>
+<li><a href="/about.html">About Us</a></li>
+<li><a href="/contact.html">Contact</a></li>
+<li><a href="/privacy-policy.html">Privacy Policy</a></li>
+<li><a href="/terms.html">Terms of Use</a></li>
+<li><a href="/disclaimer.html">Disclaimer</a></li>
+</ul></div>
+</div>
+<p class="copyright">&copy; 2026 Tattoo Guide Hub. All rights reserved. Content on this site is for general information only and is not medical advice. Tattoos are permanent &mdash; always choose a licensed, reputable artist and check the legal age and rules where you live.</p>
+</div></footer>
+</body>
+</html>
